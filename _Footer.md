@@ -7,7 +7,7 @@ Godot is an advanced, feature packed, multi-platform 2D and 3D open source game 
 ## Table of Contents
 
 1. [**Godot Engine**](#godot-engine)
-2. [**Tutorials**](#tutorials)
+2. [**Tutorials**](https://github.com/DenisItStep/Dev/wiki/Tutorials#tutorials)
 3. [**Community**](#community)
 4. [**Demos**](#demos)
 5. [**Assets**](#assets)
