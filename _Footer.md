@@ -1,5 +1,5 @@
 # GodotInfo
-![Banner](/Godot_logo.svg.png 'Banner')
+![Banner](https://github.com/DenisItStep/GodotInfo/raw/main/Godot_logo.svg.png 'Banner')
 
 ## Introduction
 Godot is an advanced, feature packed, multi-platform 2D and 3D open source game engine. It provides a huge set of common tools, so you can just focus on making your game without reinventing the wheel.
