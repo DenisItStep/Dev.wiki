@@ -15,7 +15,7 @@
 
 - 📜[Godot Engine Documentation](https://docs.godotengine.org/)
 - 📜[Godot Engine](https://godotengine.org/)
-- 📜[Godot Docs](ttps://docs.godotengine.org/)
+- 📜[Godot Docs](https://docs.godotengine.org/)
 - 📜[Standalone Version](http://godotengine.org/download)
 - 📜[Steam Version](https://store.steampowered.com/app/404790)
 - 📜[itch.io Version](https://godotengine.itch.io/godot)
